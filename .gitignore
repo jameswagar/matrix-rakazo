@@ -1,0 +1,6 @@
+/matrix-rakazo
+*.db
+*.db-*
+config.yaml
+registration.yaml
+logs/

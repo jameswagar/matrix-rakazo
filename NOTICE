@@ -1,0 +1,16 @@
+matrix-rakazo
+Licensed under the Apache License, Version 2.0; see LICENSE.
+
+The Rakazo client, selection rules and avatar renderer are ported from
+rakazo-drawbridge (Apache-2.0):
+  https://github.com/FuturePresentLabs/rakazo-drawbridge
+
+The avatar geometry, shape data (pkg/avatar/assets) and parity vectors are
+adapted from Rakazo and the FuturePresentLabs/fpl-agents fork:
+  Copyright 2026 Rakazo contributors
+  Apache License, Version 2.0
+  https://github.com/elie222/rakazo
+  packages/core/src/avatar-shape.ts, packages/ui-web/src/bot-avatar.tsx
+
+mautrix-go is licensed under the Mozilla Public License 2.0:
+  https://github.com/mautrix/go

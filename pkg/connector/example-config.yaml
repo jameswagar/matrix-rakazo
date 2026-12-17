@@ -1,0 +1,13 @@
+# How often each agent thread is checked for new completed messages.
+poll_interval: 5s
+# How often the agent list, names and pictures are re-read.
+resync_interval: 5m
+
+# Which Rakazo agents become chats. With all: false, the chats are the union
+# of ids, names (exact, case-insensitive) and, with fleet: true, the fleet
+# orchestrator and its direct children. Archived agents are never bridged.
+agents:
+    all: true
+    ids: []
+    names: []
+    fleet: false
