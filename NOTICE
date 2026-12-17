@@ -5,8 +5,9 @@ The Rakazo client, selection rules and avatar renderer are ported from
 rakazo-drawbridge (Apache-2.0):
   https://github.com/FuturePresentLabs/rakazo-drawbridge
 
-The avatar geometry, shape data (pkg/avatar/assets) and parity vectors are
-adapted from Rakazo and the FuturePresentLabs/fpl-agents fork:
+The avatar geometry, shape data (pkg/avatar/assets) and parity vectors were
+adapted in rakazo-drawbridge from Rakazo (via Future Present Labs' fpl-agents
+fork):
   Copyright 2026 Rakazo contributors
   Apache License, Version 2.0
   https://github.com/elie222/rakazo
